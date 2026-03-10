@@ -1,0 +1,32 @@
+{
+  "name": "lmu-crew-chief-ita",
+  "version": "1.0.0",
+  "description": "Ingegnere di pista virtuale in italiano per Le Mans Ultimate",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable",
+    "dev": "electron . --dev"
+  },
+  "author": "RacingAI",
+  "license": "MIT",
+  "dependencies": {
+    "electron-store": "^8.1.0",
+    "koffi": "^2.9.0"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.0"
+  },
+  "build": {
+    "appId": "com.racingai.lmu-crew-chief",
+    "productName": "LMU Crew Chief ITA",
+    "win": {
+      "target": "portable"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*"
+    ]
+  }
+}
